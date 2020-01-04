@@ -81,7 +81,9 @@ Step 6. Date Paid
 
 Note:
 Note 1. If you know someone has paid and you did not report that will be 1 demerit point
+
 Note 2. If you incur 3 demerit points in 1 week there will be a 1 day of unpaid suspension
+
 Note 3. If you incur 5 demerit points in 1 month there will be a 3 days of unpaid suspension
 
 
