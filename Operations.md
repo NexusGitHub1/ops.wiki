@@ -1,8 +1,8 @@
 https://github.com/NexusGitHub1/ops.git
 
-==========================
-Before leaving the office
-==========================
+
+## Before leaving the office
+
 
 1. # of Inquiries
 2. Name ng nag inquire sa FB, Email & Phone
@@ -11,9 +11,9 @@ Before leaving the office
 5. Invoice Sent
 6. Paaaam bago umuwi
 
-===========================================
-How to record inquiries from calls, text & facebook 
-===========================================
+
+## How to record inquiries from calls, text & facebook 
+
 
 1. copy-paste to fb inquiry
 
