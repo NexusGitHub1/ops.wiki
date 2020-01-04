@@ -8,29 +8,29 @@
 6. Paaaam bago umuwi
 
 
-## How to record inquiries from calls, text & facebook 
+## How to record daily inquiries from calls, text & facebook 
 
 1. copy-paste to fb inquiry
 
 Hi, my name is Raquel and thank you for your inquiry. Please fill-up the forms below
 
-Last Name:
-First Name:
-Course:
-Preferred Schedule:
-Cellphone #:
-Email address:
-Address:
-Company Name:
-Company Address:
-Company website:
+
+1. Course:
+2. Preferred Schedule:
+3. Location
+4. First Name:
+5. Last Name:
+6. Residential Address:
+7. Cellphone #:
+8. Email address:
 
 Thank You.
 Raquel Fernandez
+kdoz@live.com
 
-2. Encode the info in "CLS - Call Log Sheet.xlsx" from "C:\DB\Dropbox\GroupShare\01-IT_Training"
+2. Encode the info in "Daily Inquiry Record.xlsx" from "C:\DB\Dropbox\GroupShare\01-IT_Training\Student Records"
 
-3. Send email contatining Invoice, Invitation Letter & Course Outline. dont forget to cc cboz@live.com
+3. Send email containing Invoice, Invitation Letter & Course Outline. don't forget to cc cboz@live.com
 
 ## How to update Sales Record
 
