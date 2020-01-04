@@ -1,6 +1,3 @@
-https://github.com/NexusGitHub1/ops.git
-
-
 ## Before leaving the office
 
 
@@ -13,7 +10,6 @@ https://github.com/NexusGitHub1/ops.git
 
 
 ## How to record inquiries from calls, text & facebook 
-
 
 1. copy-paste to fb inquiry
 
@@ -37,9 +33,7 @@ Raquel Fernandez
 
 3. Send email contatining Invoice, Invitation Letter & Course Outline. dont forget to cc cboz@live.com
 
-===========================================
-How to update Sales Record
-===========================================
+## How to update Sales Record
 
 1. PM the student by asking the following questions:
   Last Name:
@@ -70,10 +64,6 @@ How to update Sales Record
   Amount Paid:
   Date: Paid
   Venue:
-
-===========================================
-How to update Sales Record
-===========================================
 
 
 
