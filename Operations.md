@@ -1,7 +1,7 @@
 Links
 
 Operations -> 
-Promo ->
+Promo -> https://github.com/NexusGitHub1/Promo/blob/master/1
 Expo ->
 
 
@@ -41,7 +41,7 @@ Raquel Fernandez
 
 ## How to update Sales Record or "IF SOMEONE PAY"
 
-1. PM the student by asking the following questions:
+Step 1. PM the student by asking the following questions:
 
 1. Course:
 2. Preferred Schedule:
