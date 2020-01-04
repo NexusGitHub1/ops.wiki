@@ -1,7 +1,6 @@
 ## Before leaving the office
 
-
-1. # of Inquiries
+1. Number of Inquiries
 2. Name ng nag inquire sa FB, Email & Phone
 3. Payment Made Today
 4. Ano ginawa for that day
