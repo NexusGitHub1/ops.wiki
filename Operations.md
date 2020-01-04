@@ -1,11 +1,18 @@
-## Before leaving the office
+Links
+
+Operations -> 
+Promo ->
+Expo ->
+
+
+## Before leaving the office | Status Update
 
 1. Number of Inquiries
 2. Name ng nag inquire sa FB, Email & Phone
 3. Payment Made Today
 4. Ano ginawa for that day
 5. Invoice Sent
-6. Paaaam bago umuwi
+6. Paalam bago umuwi
 
 
 ## How to record daily inquiries from calls, text & facebook 
