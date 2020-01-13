@@ -4,6 +4,25 @@ Operations ->
 Promo -> https://github.com/NexusGitHub1/Promo/blob/master/1
 Expo ->
 
+## How to reply if someone has paid
+
+# Thank you for your Payment sir. 
+
+# This is to confirm that we have received your payment of P 35,000 today via bdo online
+
+# What to do on first day
+1. Pls bring your bdo dep slip or show us the photo of your online payment
+2. Write down in your BDO deposit slip the following
+	Full Name:
+	Course:
+	Training Schedule:
+	
+3. pls show us 1 valid ID upon entry
+
+4. The training center is located at Unit 2417 24th Floor Cityland 10 Tower 2 154 H.V. Dela Costa St Ayala North, Makati City (Back of RCBC)
+
+5. We are on penthouse so from the elevator pls press 23rd floor then take the stairs going to 24th floor
+
 
 ## Before leaving the office | Status Update
 
