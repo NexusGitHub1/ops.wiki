@@ -6,11 +6,11 @@ Expo ->
 
 # How to reply if someone has paid
 
-### Thank you for your Payment sir. 
+Thank you for your Payment sir. 
 
-### This is to confirm that we have received your payment of P 35,000 today via bdo online
+This is to confirm that we have received your payment of P 35,000 today via bdo online
 
-### What to do on first day
+What to do on first day
 1. Pls bring your bdo dep slip or show us the photo of your online payment
 2. Write down in your BDO deposit slip the following
 	Full Name:
