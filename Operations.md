@@ -7,6 +7,20 @@
 3. Trainers - https://github.com/NexusGitHub1/Trainer.git
 
 -------------
+# How to email previous clients with referral fee (Jan 14, 2019)
+
+1. login sa nexusclc@yahoo.com pw Australia123!
+
+2. Forward sa kdoz@live.com
+
+3. punta sa kdoz@live.com then send email to them 
+
+4. Pag student walang referral fee so email mo "Letter of Offer to Student NO REFERRAL FEE.docx" from C:\DB\Dropbox\GroupShare\01-IT_Training\Clients
+
+5. Pag HR, Admin, Manager or anyone na nag refer basta hindi student me referral fee. so email mo "Letter of Offer to HR WITH REFERRAL.docx"  from C:\DB\Dropbox\GroupShare\01-IT_Training\Clients
+
+
+-------------
 
 # How to gather email address from previous clients
 
