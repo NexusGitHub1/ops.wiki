@@ -1,8 +1,12 @@
-Links
+# GitHub Link
 
-Operations -> 
-Promo -> https://github.com/NexusGitHub1/Promo/blob/master/1
-Expo ->
+1. Operations https://github.com/NexusGitHub1/ops/wiki/Operations
+
+2. Promo https://github.com/NexusGitHub1/Promo/blob/master/1
+
+3. Trainers - https://github.com/NexusGitHub1/Trainer.git
+
+-------------
 
 # How to gather email address from previous clients
 
