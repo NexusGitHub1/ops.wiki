@@ -4,7 +4,36 @@ Operations ->
 Promo -> https://github.com/NexusGitHub1/Promo/blob/master/1
 Expo ->
 
-# How to reply if someone has paid
+# How to gather email address from previous clients
+
+1. login sa nexusclc@yahoo.com pw Australia123!
+2. Check all inquiries from that email and get the following
+
+Role
+First Name
+Last Name
+Email
+Title
+Mobile
+Phone
+Date Enrolled
+Company
+Company Website
+Address
+City 
+Course
+
+3. Encode that in Exisitng_Client_Lists.xlsx under 
+C:\DB\Dropbox\GroupShare\01-IT_Training\Clients
+
+4. hit save
+
+5. then every 12pm and 4pm send me a message on how many you encoded
+
+------
+
+
+# How to reply if someone has paid Jan 14, 2019
 
 Thank you for your Payment sir. 
 
